@@ -115,6 +115,9 @@ window.ECOPITA_SITE = {"group":"kusou","baseUrl":"https://kusou-eco.github.io"};
   };
 })(window);
 
+// Form beacon (stage I): after a form lookup the page sends one observation request. Remove this line to stop.
+window.ECOPITA_FORM_BEACON = { enabled: true, mode: 'pilot', limit: 20 };
+
 (function(root) {
   'use strict';
   var LABEL = "株式会社空創";
