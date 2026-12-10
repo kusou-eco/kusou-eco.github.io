@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "site": "kusou",
-  "source_commit": "5f47c6d0fa7e1aefd1d73e4a05be93c32e514157",
+  "source_commit": "0398041ca7f122c93026f094406458115f385c16",
   "excluded": [
     ".git",
     "woff-test",
@@ -21,8 +21,8 @@
     },
     {
       "path": "card-pay.html",
-      "size": 26178,
-      "sha256": "6e2725fd919fc23f2cd143bf1c58a7829baebeacdb8e1286f584c41dcd3c0c80"
+      "size": 33079,
+      "sha256": "130db30c5b0cc4ee09c3cecef41ee96886e4798a905a50ffc07c02ca8b20ab35"
     },
     {
       "path": "cases.html",
@@ -196,8 +196,8 @@
     },
     {
       "path": "shared-site-config.js",
-      "size": 8300,
-      "sha256": "56abdaed71aa4f86615d0257f65c0efaf92feef2089296003d88d9c35fb637b7"
+      "size": 8415,
+      "sha256": "7c6757c6da3549e3a93115d7b0a2629a25881f71aef829d42ae4305b9d1ee7d7"
     },
     {
       "path": "write-async-status.js",
