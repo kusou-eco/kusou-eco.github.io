@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "site": "kusou",
-  "source_commit": "2aef979b40ec3e3e5cf47fe66f59325c91cf6ac9",
+  "source_commit": "1acf1b40796525f66e73febd0f855fcc86ae36c6",
   "excluded": [
     ".git",
     "woff-test",
@@ -196,8 +196,8 @@
     },
     {
       "path": "shared-site-config.js",
-      "size": 8415,
-      "sha256": "7c6757c6da3549e3a93115d7b0a2629a25881f71aef829d42ae4305b9d1ee7d7"
+      "size": 8452,
+      "sha256": "b6edaa16496b3076e72313bb4780a782919ada4d5be11b0bfb907c5d5d781821"
     },
     {
       "path": "write-async-status.js",
