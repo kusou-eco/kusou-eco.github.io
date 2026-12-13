@@ -164,7 +164,7 @@ window.ECOPITA_FORM_READ_SITE = JSON.parse("{\"enabled\":{\"quote_lookup\":true,
   'use strict';
   var modes = {
     site_2: {portal:'off', receipt_lookup:'off', cases:'off', reward:'off', company_dashboard:'off'},
-    site_3: {portal:'shadow', receipt_lookup:'off', cases:'shadow', reward:'off', company_dashboard:'off'}
+    site_3: {portal:'shadow', receipt_lookup:'shadow', cases:'shadow', reward:'off', company_dashboard:'off'}
   };
   var groups = {crown:'site_2', kusou:'site_3'};
   var service = 'https://portal-shadow-mhfanijn6a-an.a.run.app';
