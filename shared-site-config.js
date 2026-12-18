@@ -576,7 +576,7 @@ window.ECOPITA_FORM_READ_SITE = JSON.parse("{\"enabled\":{\"quote_lookup\":true,
   }
   root.ECOPITA_COMPANY_READ = Object.freeze({mode:mode,load:load});
 })(window);
-window.ECOPITA_DOCUMENT_COMMAND = JSON.parse("{\"enabled\":true,\"siteSlot\":\"site_3\",\"groupId\":\"kusou\",\"quote\":false,\"receipt\":false}");
+window.ECOPITA_DOCUMENT_COMMAND = JSON.parse("{\"enabled\":true,\"siteSlot\":\"site_3\",\"groupId\":\"kusou\",\"quote\":true,\"receipt\":true}");
 window.ECOPITA_S4_SCREENS = {...{"siteSlot":"site_3","estimate":"gas","expense":"gas","reserve":"gas","pilotStaff":[],"gasFallback":{"estimate":true,"expense":false,"reserve":false}},groupId:window.ECOPITA_SITE.group};
 window.ECOPITA_EXPENSE_SCREEN = {...{"siteSlot":"site_3","expense":"cloud","pilotStaff":[],"gasFallback":{"expense":false}},groupId:window.ECOPITA_SITE.group};
 window.ECOPITA_RESERVATION_SCREEN = {siteSlot:window.ECOPITA_FORM_READ_SITE.siteSlot,groupId:window.ECOPITA_FORM_READ_SITE.groupId,reserve:'cloud',pilotStaff:[],gasFallback:{reserve:false}};
