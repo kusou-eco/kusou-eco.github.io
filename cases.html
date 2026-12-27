@@ -326,12 +326,11 @@ function render(json){
   document.getElementById('mainScreen').style.display='block';
 }
 
-// 会社の表示だけ: 未入金が 0 件なら絞らずに全件を出す。人が絞り込みを触った後は変えない。
+// 未入金が 0 件なら絞らずに全件を出す。人が絞り込みを触った後は変えない。
 function defaultFilters_(){
   if(FILTERS_TOUCHED)return;
-  var company=window.ECOPITA_SITE.group!=='main'||!!STATE.companyGroup;
   var unpaid=ALL_ROWS.some(function(r){return r.pay_method==='銀行振り込み'&&(r.pay_status==='未入金'||r.pay_status==='期限超過');});
-  FILTERS=company&&!unpaid?{payMethod:'',status:'',payStatus:''}:{payMethod:'銀行振り込み',status:'',payStatus:'未入金+期限超過'};
+  FILTERS=unpaid?{payMethod:'銀行振り込み',status:'',payStatus:'未入金+期限超過'}:{payMethod:'',status:'',payStatus:''};
 }
 
 function toggleDD(key,btn){

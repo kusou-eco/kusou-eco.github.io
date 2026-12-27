@@ -768,13 +768,13 @@ function render(json, period) {
     document.getElementById('payAlertLabel').textContent = '期限超過・未入金';
     document.getElementById('payAlertBadge').style.display = 'flex';
     payAlert.style.display = 'flex';
-  } else if (window.ECOPITA_SITE.group !== 'main' || STATE.companyGroup) {
-    // 会社の表示だけ: 未入金が無くても案件一覧への入口を出す。
+  } else {
+    // 未入金が無くても案件一覧への入口を出す。
     document.getElementById('payAlertLabel').textContent = '案件一覧';
     document.getElementById('payAlertAmount').textContent = '';
     document.getElementById('payAlertBadge').style.display = 'none';
     payAlert.style.display = 'flex';
-  } else { payAlert.style.display = 'none'; }
+  }
 
   var kpis = [
     { label: '受付数',     value: s.total_received,   unit: '件', color: 'var(--text)',   dot: 'var(--text2)' },
