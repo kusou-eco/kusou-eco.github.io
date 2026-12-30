@@ -778,3 +778,4 @@ if (window.ECOPITA_DOCUMENT_GAS_FALLBACK === undefined) window.ECOPITA_DOCUMENT_
   }
   root.ECOPITA_MANAGER_SWITCH = {open:open};
 })(window, [{"id":"crown","displayName":"Crown"},{"id":"kusou","displayName":"株式会社空創"},{"id":"btl","displayName":"株式会社Be the light"}]);
+window.ECOPITA_COMPANY_PIN_DIRECT_SITE = window.ECOPITA_SITE.group; // 0035
